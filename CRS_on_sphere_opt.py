@@ -2427,6 +2427,10 @@ def path_generation_and_check_sym(max_turn_rate, initial_config, terminal_config
                     sym_path.append("L+")
                 elif enum["path"][i] == "G-":
                     sym_path.append("G+")
+                elif enum["path"][i] == "L0":
+                    sym_path.append("R0")
+                elif enum["path"][i] == "R0":
+                    sym_path.append("L0")
                 sym_lengths.append(enum["angles"][i])
             feas_list.append({"path": sym_path, "angles": sym_lengths}) # append path to feasible list if checked feasible
 
